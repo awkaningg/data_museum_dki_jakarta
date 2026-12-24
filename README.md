@@ -59,7 +59,8 @@ data_museum_dki_jakarta/
 ├── docs/             # metadata, data dictionary, provenance, etika, CHANGELOG, grafik
 ├── logs/             # log pipeline
 ├── reports/figures/  # grafik total koleksi per museum
-└── src/              # berkas SQL
+├── src/              # berkas SQL
+└── README.md         # dokumentasi proyek
 ```
 
 ## Alur pengolahan

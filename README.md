@@ -56,7 +56,8 @@ data_museum_dki_jakarta/
 │   ├── interim/      # museum_bersih.csv
 │   ├── processed/    # hasil transformasi dan penggabungan UTS
 │   └── final/        # dataset v1.0.0, v1.0.1, dan museum_dki.db
-├── docs/             # metadata, data dictionary, provenance, etika, CHANGELOG, grafik
+├── docs/             # metadata, data dictionary, provenance, etika, CHANGELOG
+   └──charts          # grafik
 ├── logs/             # log pipeline
 ├── reports/figures/  # grafik total koleksi per museum
 ├── src/              # berkas SQL

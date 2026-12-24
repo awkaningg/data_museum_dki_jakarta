@@ -1,0 +1,21 @@
+{
+  "periode_data": "periode_data",
+  "wilayah": "wilayah",
+  "nama_museum": "nama_museum",
+  "nama_koleksi": "nama_koleksi",
+  "jumlah": "jumlah",
+  "wilayah_raw": "wilayah_raw",
+  "tahun": "tahun",
+  "is_2024": "is_2024",
+  "periode_terbaru": "periode_terbaru",
+  "koleksi_bersih": "koleksi_bersih",
+  "koleksi_token": "koleksi_token",
+  "jumlah_kata": "jumlah_kata",
+  "proporsi_di_museum": "proporsi_di_museum",
+  "segmen_jumlah": "segmen_jumlah",
+  "is_koleksi_tunggal": "is_koleksi_tunggal",
+  "panjang_nama_koleksi": "panjang_nama_koleksi",
+  "delta_jumlah_periode": "delta_jumlah_periode",
+  "jumlah_minmax": "jumlah_minmax",
+  "jumlah_z": "jumlah_z"
+}

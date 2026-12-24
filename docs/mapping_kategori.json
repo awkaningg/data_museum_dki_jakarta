@@ -1,0 +1,13 @@
+{
+  "wilayah": {
+    "mapping": {
+      "Kota Adm. Jakarta Pusat": "Jakarta Pusat",
+      "Kota Adm. Jakarta Utara": "Jakarta Utara",
+      "Kota Adm. Jakarta Barat": "Jakarta Barat",
+      "Kota Adm. Jakarta Selatan": "Jakarta Selatan",
+      "Kota Adm. Jakarta Timur": "Jakarta Timur"
+    },
+    "pra_proses": "str.strip() sebelum map",
+    "nilai_tidak_dikenal": "Tidak Diketahui"
+  }
+}

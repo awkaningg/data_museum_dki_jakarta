@@ -1,0 +1,38 @@
+{
+  "judul": "Dataset Koleksi Museum DKI Jakarta Hasil Praktikum BIFP-243",
+  "deskripsi": "Dataset koleksi museum di DKI Jakarta hasil pembersihan (Pertemuan 8) dan transformasi (Pertemuan 9) pada praktikum Akuisisi dan Manajemen Data.",
+  "versi": "1.0.1",
+  "penanggung_jawab": {
+    "nama": "Clementin Christianingsi Mune Harum",
+    "nim": "2501010363",
+    "email": "2501010363@instiki.ac.id"
+  },
+  "institusi": "INSTIKI - Program Studi Informatika",
+  "sumber_data": [
+    {
+      "nama": "Data Koleksi Museum DKI Jakarta (periode 2023-2024)",
+      "url": "-",
+      "metode": "ekstraksi & pembersihan pipeline BIFP-243",
+      "lisensi": "CC BY 4.0"
+    }
+  ],
+  "periode_cakupan": {
+    "mulai": "2023",
+    "selesai": "2024"
+  },
+  "jumlah_record": 7427,
+  "jumlah_kolom": 19,
+  "format_berkas": [
+    "csv"
+  ],
+  "lisensi_dataset": "CC BY-NC 4.0",
+  "berisi_data_pribadi": false,
+  "tindakan_privasi": "Data agregat koleksi museum; tidak memuat data pribadi individu",
+  "batasan_penggunaan": "Hanya mencakup periode 2023-2024 pada museum DKI Jakarta yang tercatat, sehingga belum mewakili seluruh museum atau periode di luar rentang tersebut.",
+  "waktu_pembuatan": "2026-12-24T04:50:01",
+  "berkas": "data/final/dataset_museum_dki_v1.0.1.csv",
+  "checksum_sha256": "308495a226f82c96e2efdae75f67a87b3eb5adbe6b3f713a46581c0821a353d1",
+  "data_dictionary": "docs/data_dictionary.csv",
+  "riwayat_transformasi": "docs/catatan_transformasi.json",
+  "cara_sitasi": "Harum, C. C. M. (2026). Dataset Koleksi Museum DKI Jakarta (Praktikum BIFP-243), versi 1.0.1. INSTIKI."
+}

@@ -1,0 +1,9 @@
+no,langkah,aturan,baris_terdampak,alasan
+1,nama kolom,pastikan snake_case; hapus kolom kosong [],0,konsisten dengan naming convention dan mudah dipanggil di kode
+2,duplikat penuh,drop_duplicates(),86,baris identik tersalin dua kali saat ekspor
+3,nama museum,strip + spasi ganda -> satu + title() + koreksi typo,7427,satu museum harus punya satu ejaan agar agregasi benar
+4,periode_data,normalisasi periode tahun (tanpa tanggal harian),0,"dataset koleksi museum menggunakan periode tahun, bukan tanggal transaksi"
+5,jumlah,hapus teks/pemisah ribuan -> integer,9,angka tersimpan sebagai teks tidak bisa dihitung
+6,baris tidak valid,hapus bila periode kosong / jumlah <= 0 / museum di luar daftar,0,"baris kosong, jumlah tidak valid, atau nama museum di luar daftar resmi"
+7,duplikat kunci,"drop_duplicates(subset=['periode_data', 'wilayah', 'nama_museum', 'nama_koleksi'], keep='first')",0,koleksi yang sama pada museum dan periode yang sama tercatat lebih dari sekali; entri pertama dianggap sah
+8,wilayah,normalisasi huruf besar/kecil menjadi Title Case,7427,agar penulisan nama wilayah seragam dan mudah dibaca

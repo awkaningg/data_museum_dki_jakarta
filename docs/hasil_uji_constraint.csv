@@ -1,0 +1,4 @@
+no,pernyataan,status,pesan_error
+1,"INSERT INTO koleksi_museum (id_museum, periode_data, nama_koleksi, jum",DITOLAK,FOREIGN KEY constraint failed
+2,"INSERT INTO koleksi_museum (id_museum, periode_data, nama_koleksi, jum",DITOLAK,CHECK constraint failed: jumlah >= 0
+3,"INSERT INTO museum_induk (nama_museum, wilayah, periode_data) VALUES (",DITOLAK,UNIQUE constraint failed: museum_induk.nama_museum

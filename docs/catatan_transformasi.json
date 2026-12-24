@@ -1,0 +1,30 @@
+{
+  "dibuat": "2026-12-24T04:31:39",
+  "sumber": "data/interim/museum_bersih.csv",
+  "jumlah_baris": 7427,
+  "jumlah_kolom_awal": 5,
+  "jumlah_kolom_akhir": 19,
+  "kolom_baru": [
+    "wilayah_raw",
+    "tahun",
+    "is_2024",
+    "periode_terbaru",
+    "koleksi_bersih",
+    "koleksi_token",
+    "jumlah_kata",
+    "proporsi_di_museum",
+    "segmen_jumlah",
+    "is_koleksi_tunggal",
+    "panjang_nama_koleksi",
+    "delta_jumlah_periode",
+    "jumlah_minmax",
+    "jumlah_z"
+  ],
+  "langkah": [
+    "normalisasi wilayah (mapping_kategori.json)",
+    "normalisasi teks nama_koleksi",
+    "fitur turunan",
+    "reshape wide/long",
+    "scaling min-max & z-score (scaler_params.json)"
+  ]
+}

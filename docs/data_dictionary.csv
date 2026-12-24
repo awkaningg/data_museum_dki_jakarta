@@ -1,0 +1,20 @@
+nama_kolom,tipe_data,satuan,definisi,rentang_nilai,contoh_nilai,n_missing,pct_missing,n_unik,wajib_isi,sumber_kolom
+periode_data,int64,tahun,Tahun periode pencatatan koleksi museum (YYYY),2023 - 2024,2023,0,0.0,2,True,mentah
+wilayah,object,-,Wilayah kota administrasi DKI Jakarta setelah normalisasi dan perapian kapitalisasi (PATCH v1.0.1),"Jakarta Barat, Jakarta Pusat, Jakarta Selatan, Jakarta Timur, Jakarta Utara",Jakarta Barat,0,0.0,5,True,turunan
+nama_museum,object,-,Nama museum pengelola koleksi di DKI Jakarta setelah normalisasi label PATCH v1.0.1,"Museum Sejarah Jakarta, Museum Seni Rupa dan Keramik, Museum Tekstil, Museum Wayang, Museum Joang '45 ...",Museum Sejarah Jakarta,0,0.0,11,True,mentah
+nama_koleksi,object,-,Nama atau jenis koleksi museum apa adanya,"ALAS RANJANG, ALAT CETAKAN BATA, ALAT CETAKAN GENTENG, ALAT CETAKAN UBIN, ALAT KINANG (TIANG HIASAN BURUNG) ...",ALAS RANJANG,0,0.0,5355,True,mentah
+jumlah,int64,unit,Jumlah koleksi tercatat pada baris data,1 - 12212,2,0,0.0,122,True,mentah
+wilayah_raw,object,-,Nilai wilayah sebelum normalisasi untuk penelusuran,"Kota Adm. Jakarta Barat, Kota Adm. Jakarta Pusat, Kota Adm. Jakarta Selatan, Kota Adm. Jakarta Timur, Kota Adm. Jakarta Utara",Kota Adm. Jakarta Barat,0,0.0,5,True,mentah
+tahun,int64,tahun,Tahun numerik dari periode pencatatan koleksi,2023 - 2024,2023,0,0.0,2,True,turunan
+is_2024,bool,boolean,True bila periode pencatatan adalah tahun 2024,"False, True",False,0,0.0,2,True,turunan
+periode_terbaru,bool,boolean,True bila baris berada pada periode maksimum dataset,"False, True",False,0,0.0,2,True,turunan
+koleksi_bersih,object,-,"Nama koleksi setelah huruf kecil, pembersihan tanda baca, dan spasi","alas ranjang, alat cetakan bata, alat cetakan genteng, alat cetakan ubin, alat kinang tiang hiasan burung ...",alas ranjang,0,0.0,5349,True,turunan
+koleksi_token,object,-,Tokenisasi nama koleksi tanpa stopword,"alas ranjang, alat cetakan bata, alat cetakan genteng, alat cetakan ubin, alat kinang tiang hiasan burung ...",alas ranjang,0,0.0,5345,True,turunan
+jumlah_kata,int64,kata,Jumlah kata pada nama atau token koleksi,1 - 32,2,0,0.0,29,True,turunan
+proporsi_di_museum,float64,rasio,Pangsa jumlah koleksi terhadap total koleksi museum per periode,0.0001 - 0.9573,0.0003,0,0.0,178,True,turunan
+segmen_jumlah,object,-,"Kelompok skala jumlah koleksi (Tunggal, Sedikit, Sedang, Banyak)","Sedikit (2-5), Sedang (6-20), Tunggal (1), Banyak (>20)",Sedikit (2-5),0,0.0,4,True,turunan
+is_koleksi_tunggal,bool,boolean,True bila jumlah koleksi tepat 1 unit untuk audit katalog,"False, True",False,0,0.0,2,True,turunan
+panjang_nama_koleksi,int64,karakter,Panjang karakter pada nama koleksi,3 - 219,12,0,0.0,146,True,turunan
+delta_jumlah_periode,float64,unit,Selisih jumlah koleksi antarperiode pada museum yang sama; NaN jika tanpa pembanding,-120.0 - 800.0,0.0,5496,74.0,29,False,turunan
+jumlah_minmax,float64,skala 0-1,"Jumlah koleksi diskalakan min-max (min 1, max 12212)",0.0 - 1.0,0.0,0,0.0,42,True,turunan
+jumlah_z,float64,simpangan baku,"Z-score jumlah koleksi (mean 8.9649, std 203.9621)",-0.039 - 59.83,-0.034,0,0.0,122,True,turunan
